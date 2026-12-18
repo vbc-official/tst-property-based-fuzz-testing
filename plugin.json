@@ -1,0 +1,17 @@
+{
+  "name": "tst-property-based-fuzz-testing",
+  "displayName": "Finding Edge-Case Bugs with Property-Based and Fuzz Testing (Tìm lỗi biên bằng Property-Based Testing và Fuzz Testing)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/tst-property-based-fuzz-testing",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Finding Edge-Case Bugs with Property-Based and Fuzz Testing | Tìm lỗi biên bằng Property-Based Testing và Fuzz Testing - Phát hiện lỗi biên tinh vi",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply tst-property-based-fuzz-testing (Tìm lỗi biên bằng Property-Based Testing và Fuzz Testing) to my current task",
+    "Validate inputs and checklist for tst-property-based-fuzz-testing"
+  ]
+}
